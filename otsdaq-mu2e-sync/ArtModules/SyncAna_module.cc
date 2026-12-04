@@ -22,7 +22,7 @@
 #include <TH2.h>
 #include <TTree.h>
 
-#include "trace.h"
+#include "TRACE/trace.h"
 #define TRACE_NAME "SyncAna"
 
 namespace mu2e {
